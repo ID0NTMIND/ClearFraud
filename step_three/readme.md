@@ -102,3 +102,45 @@
     *   **Качество ML-модели:** **PR-AUC > 0.25** (базовая модель на нашем датасете — 0.12).
     *   **Доля принятых оператором выводов:** **> 85%** (метрика, предложенная в ходе обсуждения с преподавателями на предыдущих степах).
     *   **Противовесная метрика:** Рост FPR не более чем на X% при снижении TTT (контроль ошибок при ускорении).
+
+
+
+### FICO Falcon Fraud Manager
+- [Capterra: обзор и отзывы](https://www.capterra.com/p/160617/Falcon-Fraud-Manager/#reviews)
+- [Gartner Peer Insights: обзор и рейтинги](https://www.gartner.com/reviews/product/fico-falcon-fraud-manager)
+- [PeerSpot: сравнение FICO Falcon и Featurespace](https://www.peerspot.com/products/comparisons/featurespace-aric-fraud-hub_vs_fico-falcon-platform)
+- [PeerSpot: сравнение ACI Fraud Management и FICO Falcon](https://www.peerspot.com/products/comparisons/aci-fraud-management_vs_fico-falcon-platform)
+- [FICO: официальный кейс EnterCard (снижение потерь на 60%)](https://www.fico.com/en/latest-thinking/case-studies/entercard-cut-fraud-loss-rate-60)
+
+### Feedzai
+- [Gartner Peer Insights: обзор и отзывы](https://www.gartner.com/reviews/product/feedzai-10262518)
+- [Capterra: отзывы пользователей](https://www.capterra.com/p/197111/Feedzai/#reviews)
+- [Tooliverse: обзор 2026](https://tooliverse.ai/tools/feedzai)
+- [Feedzai: официальный сайт](https://www.feedzai.com/)
+- [Feedzai: страница платформы Feedzai IQ](https://www.feedzai.com/products/feedzai-iq/)
+
+### Featurespace (ARIC Risk Hub)
+- [Gartner Peer Insights: обзор ARIC Risk Hub](https://www.gartner.com/reviews/product/aric-risk-hub)
+- [ToolRadar: обзор, цены и отзывы](https://toolradar.com/tools/featurespace#alternatives)
+- [QKS Group: профиль продукта](https://qksgroup.com/product/aric-risk-hub/)
+- [QKS Group: SPARK Matrix для Enterprise Fraud Management (2024)](https://qksgroup.com/research/spark-matrix-enterprise-fraud-management-2024/)
+
+### Sber AntiFraud Platform (SAFP)
+- [GlobalCIO: описание проекта и результаты](https://globalcio.ru/projectoftheyear/list/63261/#1)
+- [Habr: новость о запуске Sber Anti-Fraud Bug Bounty](https://habr.com/ru/articles/912364/)
+- [CNews: итоги 2025 года по защите клиентов](https://safe.cnews.ru/news/line/2025-12-22_sberbank_v_2025_g_pomog_rossiyanam)
+- [GlobalCIO: страница проекта (расширенная)](https://globalcio.ru/projectoftheyear/list/?nomination=49089#23)
+
+### Т-Банк (Т-Защита)
+- [Habr: техническая статья «Как Т-Банк узнаёт ваш компьютер: реверс антифрод-коллектора wev.js»](https://habr.com/ru/articles/1110740/)
+- [Habr: новость «Т-Банк представил антифрод-сервис "Ловушка для мошенников"»](https://habr.com/ru/articles/912364/)
+- [Habr: новость «Т-Банк расширил защиту от мошенничества»](https://habr.com/ru/articles/905748/)
+- [Bankiros: отзыв о страховке от мошенничества (199 руб./мес.)](https://bankiros.ru/bank/tcs/otzyv/174766)
+- [PlusWorld: запуск страховки от мошенников](https://plusworld.ru/journal/2025/08/11/1164504/)
+
+### BI.ZONE AntiFraud
+- [SecRadar: сравнение российских антифрод-систем](https://secradar.ru/radar/antifraud/?product=sfd#comparison)
+- [TAdviser: новость о сертификате ФСТЭК России](https://www.tadviser.ru/index.php/Новости:BI.Zone_AntiFraud_получил_сертификат_ФСТЭК_России)
+- [Anti-malware.ru: новость об упрощении внедрения и коробочной версии](https://www.anti-malware.ru/news/2025-06-26-111332/46469#1)
+- [Anti-malware.ru: новость о сертификате ФСТЭК (4 уровень доверия)](https://www.anti-malware.ru/news/2026-02-20/44444)
+- [BI.ZONE: официальная страница продукта](https://bi.zone/catalog/products/antifraud/)
