@@ -1,0 +1,188 @@
+﻿transaction_id,reason,fraud_type,transaction_amount,merchant_category,merchant_country,transaction_channel,card_present,used_chip,used_pin,account_age_days,transactions_last_1h,fraud_amount_lost
+TXN-00002889,CNP-фрод с картой,Card-Not-Present,206.01,Healthcare & Pharmacy,Russia,In-store,1,1,0,866,0,176.85
+TXN-00003217,CNP-фрод с картой,Card-Not-Present,57.04,Restaurant & Dining,USA,In-store,1,1,0,2241,1,35.15
+TXN-00003850,CNP-фрод с картой,Card-Not-Present,35.22,Clothing & Apparel,USA,In-store,1,1,0,53,2,34.64
+TXN-00017633,CNP-фрод с картой,Card-Not-Present,17.52,Gas Station,Romania,In-store,1,1,0,887,0,15.18
+TXN-00020936,CNP-фрод с картой,Card-Not-Present,25.19,Grocery & Supermarket,Italy,In-store,1,1,0,525,0,15.62
+TXN-00027415,CNP-фрод с картой,Card-Not-Present,19.35,Auto & Transportation,USA,In-store,1,0,0,152,4,16.95
+TXN-00028235,CNP-фрод с картой,Card-Not-Present,194.52,Clothing & Apparel,Russia,In-store,1,1,0,143,3,142.15
+TXN-00028361,CNP-фрод с картой,Card-Not-Present,170.28,Restaurant & Dining,Australia,In-store,1,1,0,2658,0,168.32
+TXN-00032018,CNP-фрод с картой,Card-Not-Present,23.91,Clothing & Apparel,Romania,In-store,1,1,0,233,0,22.78
+TXN-00036178,CNP-фрод с картой,Card-Not-Present,25.68,Restaurant & Dining,USA,In-store,1,1,0,286,0,22.53
+TXN-00036415,CNP-фрод с картой,Card-Not-Present,97.3,Gas Station,France,In-store,1,1,0,239,0,74.43
+TXN-00043286,CNP-фрод с картой,Card-Not-Present,4.59,Gas Station,China,In-store,1,1,0,292,0,4.11
+TXN-00045168,CNP-фрод с картой,Card-Not-Present,5.22,Grocery & Supermarket,Nigeria,In-store,1,1,0,719,4,3.79
+TXN-00045705,CNP-фрод с картой,Card-Not-Present,468.66,Electronics & Technology,Germany,In-store,1,0,0,829,4,331.38
+TXN-00046903,CNP-фрод с картой,Card-Not-Present,160.46,Healthcare & Pharmacy,Nigeria,In-store,1,0,0,498,5,97.11
+TXN-00055188,CNP-фрод с картой,Card-Not-Present,202.09,Hotel & Lodging,Romania,In-store,1,1,0,552,0,158.77
+TXN-00058754,CNP-фрод с картой,Card-Not-Present,5.75,Clothing & Apparel,Romania,In-store,1,1,0,322,0,4.25
+TXN-00060883,CNP-фрод с картой,Card-Not-Present,14.96,Utilities & Telecom,Spain,In-store,1,1,0,1023,3,13.67
+TXN-00062840,CNP-фрод с картой,Card-Not-Present,78.11,Electronics & Technology,Canada,In-store,1,1,0,20,0,57.45
+TXN-00062890,CNP-фрод с картой,Card-Not-Present,31.85,Electronics & Technology,Germany,In-store,1,1,0,551,0,23.94
+TXN-00071076,CNP-фрод с картой,Card-Not-Present,48.78,Healthcare & Pharmacy,Netherlands,In-store,1,1,0,1282,0,46.26
+TXN-00078866,CNP-фрод с картой,Card-Not-Present,23.04,Electronics & Technology,China,In-store,1,1,0,354,0,19.28
+TXN-00079817,CNP-фрод с картой,Card-Not-Present,52.67,Home Improvement,Australia,In-store,1,1,0,473,0,37.34
+TXN-00082328,CNP-фрод с картой,Card-Not-Present,31.94,Healthcare & Pharmacy,Spain,In-store,1,1,0,64,7,19.73
+TXN-00083641,CNP-фрод с картой,Card-Not-Present,108.08,Home Improvement,Australia,In-store,1,1,0,2044,0,87.72
+TXN-00085756,CNP-фрод с картой,Card-Not-Present,26.73,Restaurant & Dining,Germany,In-store,1,0,1,1500,0,17.38
+TXN-00087674,CNP-фрод с картой,Card-Not-Present,106.78,Electronics & Technology,Italy,In-store,1,1,0,516,1,105.85
+TXN-00093266,CNP-фрод с картой,Card-Not-Present,12.67,Grocery & Supermarket,Nigeria,In-store,1,1,0,3650,0,7.65
+TXN-00093850,CNP-фрод с картой,Card-Not-Present,21.98,Auto & Transportation,Russia,In-store,1,0,1,1394,0,20.39
+TXN-00099190,CNP-фрод с картой,Card-Not-Present,50.42,Auto & Transportation,Nigeria,In-store,1,1,0,329,0,40.21
+TXN-00004181,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,28.13,Healthcare & Pharmacy,Germany,In-store,1,1,1,65,5,23.56
+TXN-00008420,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,400.01,Healthcare & Pharmacy,Mexico,In-store,1,1,1,3,0,387.09
+TXN-00010741,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,9.35,Auto & Transportation,UK,In-store,1,1,1,434,0,7.45
+TXN-00037842,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,1.1,Grocery & Supermarket,UK,In-store,1,1,1,301,0,1.02
+TXN-00062078,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,243.55,Electronics & Technology,France,In-store,1,1,1,572,1,151.49
+TXN-00078586,CNP-фрод с картой; фрод с chip+PIN+present,Card-Not-Present,1.89,Restaurant & Dining,Russia,In-store,1,1,1,1244,1,1.17
+TXN-00000848,CP-фрод без карты,Card-Present,192.27,Auto & Transportation,France,Online,0,0,0,61,0,159.24
+TXN-00001010,CP-фрод без карты,Card-Present,932.38,Financial Services,Spain,Online,0,0,0,82,0,586.44
+TXN-00001177,CP-фрод без карты,Card-Present,166.04,Online Retail,Romania,Online,0,0,0,630,1,121.35
+TXN-00001904,CP-фрод без карты,Card-Present,24.03,Gas Station,Australia,Online,0,0,0,953,2,17.5
+TXN-00004323,CP-фрод без карты,Card-Present,16.06,Restaurant & Dining,Romania,ATM,0,0,1,430,4,11.8
+TXN-00004973,CP-фрод без карты,Card-Present,44.52,Restaurant & Dining,Italy,Online,0,0,0,70,1,44.47
+TXN-00005041,CP-фрод без карты,Card-Present,32.56,Healthcare & Pharmacy,Germany,Online,0,0,0,501,0,21.97
+TXN-00005642,CP-фрод без карты,Card-Present,64.03,Grocery & Supermarket,Mexico,Online,0,0,0,127,0,47.62
+TXN-00005961,CP-фрод без карты,Card-Present,303.07,Travel & Airlines,Germany,Online,0,0,0,188,8,266.38
+TXN-00007089,CP-фрод без карты,Card-Present,34.33,Healthcare & Pharmacy,India,ATM,0,0,1,37,0,23.68
+TXN-00007103,CP-фрод без карты,Card-Present,1744.05,Financial Services,Spain,Mobile App,0,0,0,903,0,1426.85
+TXN-00008373,CP-фрод без карты,Card-Present,31.27,Grocery & Supermarket,Nigeria,ATM,0,0,1,1123,1,26.21
+TXN-00012206,CP-фрод без карты,Card-Present,60.62,Online Retail,Canada,Online,0,0,0,571,1,46.62
+TXN-00012252,CP-фрод без карты,Card-Present,29.66,Online Retail,Canada,Online,0,0,0,1064,0,29.04
+TXN-00012738,CP-фрод без карты,Card-Present,168.42,Gas Station,Netherlands,Mobile App,0,0,0,2626,0,118.64
+TXN-00013763,CP-фрод без карты,Card-Present,1259.6,Travel & Airlines,USA,Mobile App,0,0,0,985,1,814.16
+TXN-00013832,CP-фрод без карты,Card-Present,238.47,Online Retail,Brazil,Online,0,0,0,379,0,220.6
+TXN-00016815,CP-фрод без карты,Card-Present,56.36,Entertainment & Streaming,Australia,Mobile App,0,0,0,341,0,41.44
+TXN-00016880,CP-фрод без карты,Card-Present,907.08,Travel & Airlines,China,Online,0,0,0,1370,2,837.15
+TXN-00017200,CP-фрод без карты,Card-Present,117.03,Online Retail,Australia,Online,0,0,0,144,1,103.31
+TXN-00017235,CP-фрод без карты,Card-Present,5.62,Gas Station,USA,Online,0,0,0,1149,4,3.6
+TXN-00017752,CP-фрод без карты,Card-Present,224.58,Electronics & Technology,USA,Mobile App,0,0,0,989,0,167.35
+TXN-00018050,CP-фрод без карты,Card-Present,28.51,Gas Station,USA,Mobile App,0,0,0,1645,3,27.01
+TXN-00018248,CP-фрод без карты,Card-Present,151.33,Auto & Transportation,Netherlands,ATM,0,0,1,723,1,128.85
+TXN-00020349,CP-фрод без карты,Card-Present,71.88,Hotel & Lodging,Netherlands,ATM,0,0,1,1079,0,58.73
+TXN-00020875,CP-фрод без карты,Card-Present,62.75,Gas Station,China,Online,0,0,0,1284,3,38.21
+TXN-00020963,CP-фрод без карты,Card-Present,123.18,Healthcare & Pharmacy,Canada,ATM,0,0,1,219,0,97.54
+TXN-00024987,CP-фрод без карты,Card-Present,352.39,Hotel & Lodging,France,ATM,0,0,1,138,0,312.62
+TXN-00028278,CP-фрод без карты,Card-Present,78.8,Restaurant & Dining,China,Mobile App,0,0,0,443,0,68.76
+TXN-00028551,CP-фрод без карты,Card-Present,17.09,Education,Germany,Online,0,0,0,191,0,13.2
+TXN-00028954,CP-фрод без карты,Card-Present,186.01,Travel & Airlines,Germany,Online,0,0,0,341,0,116.82
+TXN-00029182,CP-фрод без карты,Card-Present,12.21,Hotel & Lodging,Brazil,Online,0,0,0,781,0,7.5
+TXN-00029614,CP-фрод без карты,Card-Present,188.81,Clothing & Apparel,Canada,Online,0,0,0,65,0,119.42
+TXN-00030121,CP-фрод без карты,Card-Present,9.79,Entertainment & Streaming,Australia,Online,0,0,0,265,0,7.33
+TXN-00030515,CP-фрод без карты,Card-Present,2.97,Gas Station,France,Online,0,0,0,400,1,2.19
+TXN-00030651,CP-фрод без карты,Card-Present,120.46,Hotel & Lodging,Australia,ATM,0,0,1,866,4,91.01
+TXN-00031581,CP-фрод без карты,Card-Present,652.16,Online Retail,Nigeria,Online,0,0,0,40,3,565.46
+TXN-00033370,CP-фрод без карты,Card-Present,64.86,Restaurant & Dining,Canada,Online,0,0,0,532,0,63.86
+TXN-00036388,CP-фрод без карты,Card-Present,10.34,Clothing & Apparel,Romania,Mobile App,0,0,0,3650,1,8.63
+TXN-00036832,CP-фрод без карты,Card-Present,66.02,Utilities & Telecom,Japan,Online,0,0,0,920,0,48.62
+TXN-00037659,CP-фрод без карты,Card-Present,146.68,Grocery & Supermarket,Germany,ATM,0,0,1,1544,0,104.79
+TXN-00038153,CP-фрод без карты,Card-Present,171.69,Auto & Transportation,Netherlands,Online,0,0,0,505,1,127.95
+TXN-00038302,CP-фрод без карты,Card-Present,3.28,Grocery & Supermarket,South Africa,ATM,0,0,1,487,3,2.52
+TXN-00040097,CP-фрод без карты,Card-Present,25.08,Entertainment & Streaming,France,Online,0,0,0,340,1,17.15
+TXN-00042668,CP-фрод без карты,Card-Present,39.72,Electronics & Technology,Canada,Online,0,0,0,418,0,39.42
+TXN-00042723,CP-фрод без карты,Card-Present,2083.16,Hotel & Lodging,Canada,Online,0,0,0,1304,0,1819.69
+TXN-00044610,CP-фрод без карты,Card-Present,674.97,Home Improvement,Brazil,Mobile App,0,0,0,39,0,462.05
+TXN-00044642,CP-фрод без карты,Card-Present,5.86,Restaurant & Dining,Spain,Mobile App,0,0,0,152,1,3.81
+TXN-00046077,CP-фрод без карты,Card-Present,8.95,Restaurant & Dining,Russia,Mobile App,0,0,0,386,1,8.49
+TXN-00046554,CP-фрод без карты,Card-Present,257.05,Online Retail,China,Online,0,0,0,345,3,161.58
+TXN-00047995,CP-фрод без карты,Card-Present,278.44,Hotel & Lodging,France,ATM,0,0,1,3,0,263.42
+TXN-00048101,CP-фрод без карты,Card-Present,135.38,Clothing & Apparel,Nigeria,Mobile App,0,0,0,51,0,85.62
+TXN-00049054,CP-фрод без карты,Card-Present,51.2,Clothing & Apparel,China,Online,0,0,0,107,0,42.73
+TXN-00049432,CP-фрод без карты,Card-Present,917.62,Travel & Airlines,China,Online,0,0,0,57,1,846.46
+TXN-00049823,CP-фрод без карты,Card-Present,14.86,Gas Station,Canada,Online,0,0,0,907,1,13.28
+TXN-00050667,CP-фрод без карты,Card-Present,72.32,Healthcare & Pharmacy,Romania,Online,0,0,0,180,0,46.47
+TXN-00051563,CP-фрод без карты,Card-Present,10.71,Gas Station,China,Online,0,0,0,86,0,10.34
+TXN-00051959,CP-фрод без карты,Card-Present,142.15,Online Retail,Mexico,Online,0,0,0,132,5,132.11
+TXN-00052290,CP-фрод без карты,Card-Present,112.85,Healthcare & Pharmacy,Spain,Online,0,0,0,889,0,112.21
+TXN-00052292,CP-фрод без карты,Card-Present,11.15,Grocery & Supermarket,Spain,Online,0,0,0,978,1,8.95
+TXN-00052769,CP-фрод без карты,Card-Present,147.14,Restaurant & Dining,France,Mobile App,0,0,0,1589,3,140.48
+TXN-00054998,CP-фрод без карты,Card-Present,546.5,Electronics & Technology,China,Online,0,0,0,54,0,476.27
+TXN-00055333,CP-фрод без карты,Card-Present,28.32,Restaurant & Dining,UK,Online,0,0,0,849,0,24.41
+TXN-00057900,CP-фрод без карты,Card-Present,358.11,Healthcare & Pharmacy,Nigeria,Mobile App,0,0,0,348,2,301.53
+TXN-00057999,CP-фрод без карты,Card-Present,97.25,Online Retail,Romania,Online,0,0,0,2499,0,58.5
+TXN-00058574,CP-фрод без карты,Card-Present,56.21,Electronics & Technology,UK,Online,0,0,0,639,0,48.71
+TXN-00058658,CP-фрод без карты,Card-Present,55.69,Hotel & Lodging,USA,Online,0,0,0,499,0,42.85
+TXN-00059066,CP-фрод без карты,Card-Present,149.3,Healthcare & Pharmacy,Germany,Mobile App,0,0,0,258,5,112.23
+TXN-00064602,CP-фрод без карты,Card-Present,228.26,Online Retail,Nigeria,Online,0,0,0,167,4,183.45
+TXN-00066779,CP-фрод без карты,Card-Present,259.43,Hotel & Lodging,Romania,Mobile App,0,0,0,189,0,232.35
+TXN-00067070,CP-фрод без карты,Card-Present,136.02,Travel & Airlines,Nigeria,Online,0,0,0,900,5,99.85
+TXN-00068518,CP-фрод без карты,Card-Present,20.86,Online Retail,UK,Online,0,0,0,867,0,17.43
+TXN-00068577,CP-фрод без карты,Card-Present,20.57,Grocery & Supermarket,UK,Online,0,0,0,412,2,13.47
+TXN-00068582,CP-фрод без карты,Card-Present,24.09,Restaurant & Dining,Italy,ATM,0,0,1,918,2,16.15
+TXN-00068835,CP-фрод без карты,Card-Present,26.69,Restaurant & Dining,Japan,Online,0,0,0,733,8,24.0
+TXN-00069595,CP-фрод без карты,Card-Present,26.48,Gas Station,Nigeria,Mobile App,0,0,0,409,0,23.46
+TXN-00069826,CP-фрод без карты,Card-Present,757.96,Auto & Transportation,Nigeria,Online,0,0,0,1416,1,577.77
+TXN-00070120,CP-фрод без карты,Card-Present,6.15,Restaurant & Dining,UK,Mobile App,0,0,0,367,0,5.54
+TXN-00070122,CP-фрод без карты,Card-Present,55.5,Grocery & Supermarket,Brazil,Mobile App,0,0,0,147,5,38.14
+TXN-00072269,CP-фрод без карты,Card-Present,56.37,Online Retail,UK,Online,0,0,0,491,0,47.57
+TXN-00072732,CP-фрод без карты,Card-Present,270.83,Travel & Airlines,Canada,Online,0,0,0,262,3,202.23
+TXN-00072789,CP-фрод без карты,Card-Present,137.8,Clothing & Apparel,Russia,Online,0,0,0,283,4,117.33
+TXN-00073696,CP-фрод без карты,Card-Present,30.03,Electronics & Technology,South Africa,Online,0,0,0,598,0,28.68
+TXN-00074433,CP-фрод без карты,Card-Present,19.15,Gas Station,Canada,Online,0,0,0,544,0,18.54
+TXN-00075839,CP-фрод без карты,Card-Present,19.82,Clothing & Apparel,UK,Online,0,0,0,433,0,13.4
+TXN-00076927,CP-фрод без карты,Card-Present,76.23,Grocery & Supermarket,Germany,Online,0,0,0,1105,1,58.48
+TXN-00079054,CP-фрод без карты,Card-Present,222.22,Gas Station,Nigeria,Online,0,0,0,889,0,208.16
+TXN-00083830,CP-фрод без карты,Card-Present,84.77,Hotel & Lodging,Russia,Online,0,0,0,77,7,53.48
+TXN-00084198,CP-фрод без карты,Card-Present,248.57,Electronics & Technology,UK,Mobile App,0,0,0,273,1,211.51
+TXN-00085707,CP-фрод без карты,Card-Present,16.79,Gas Station,Canada,Mobile App,0,0,0,552,0,10.49
+TXN-00086917,CP-фрод без карты,Card-Present,141.92,Hotel & Lodging,Romania,Mobile App,0,0,0,748,1,100.5
+TXN-00089432,CP-фрод без карты,Card-Present,249.15,Electronics & Technology,Brazil,Mobile App,0,0,0,656,4,204.66
+TXN-00090858,CP-фрод без карты,Card-Present,103.09,Hotel & Lodging,Italy,Mobile App,0,0,0,650,0,97.27
+TXN-00090967,CP-фрод без карты,Card-Present,316.81,Travel & Airlines,Germany,Online,0,0,0,315,3,262.66
+TXN-00091541,CP-фрод без карты,Card-Present,144.13,Travel & Airlines,Canada,Online,0,0,0,1110,0,131.56
+TXN-00092225,CP-фрод без карты,Card-Present,82.14,Hotel & Lodging,Italy,Mobile App,0,0,0,22,7,75.23
+TXN-00093267,CP-фрод без карты,Card-Present,21.81,Online Retail,Canada,Online,0,0,0,506,0,14.27
+TXN-00094685,CP-фрод без карты,Card-Present,76.75,Auto & Transportation,UK,Mobile App,0,0,0,85,0,66.89
+TXN-00094695,CP-фрод без карты,Card-Present,273.33,Grocery & Supermarket,Russia,Mobile App,0,0,0,441,3,178.96
+TXN-00095867,CP-фрод без карты,Card-Present,713.43,Travel & Airlines,Germany,Online,0,0,0,408,1,633.62
+TXN-00095967,CP-фрод без карты,Card-Present,30.54,Grocery & Supermarket,Nigeria,Mobile App,0,0,0,769,0,29.45
+TXN-00096468,CP-фрод без карты,Card-Present,27.63,Healthcare & Pharmacy,Netherlands,Mobile App,0,0,0,293,0,17.61
+TXN-00097517,CP-фрод без карты,Card-Present,464.61,Electronics & Technology,Australia,Online,0,0,0,244,0,300.56
+TXN-00000185,фрод с chip+PIN+present,Card-Present,25.85,Electronics & Technology,Russia,In-store,1,1,1,341,3,17.36
+TXN-00000479,фрод с chip+PIN+present,Card-Present,4.9,Restaurant & Dining,Australia,In-store,1,1,1,829,4,3.47
+TXN-00008973,фрод с chip+PIN+present,Card-Present,8.51,Clothing & Apparel,Germany,In-store,1,1,1,325,0,6.35
+TXN-00010816,фрод с chip+PIN+present,Card-Present,9.35,Restaurant & Dining,France,In-store,1,1,1,1067,0,8.91
+TXN-00014071,фрод с chip+PIN+present,Card-Present,10.74,Gas Station,Nigeria,In-store,1,1,1,379,0,9.51
+TXN-00014258,фрод с chip+PIN+present,Card-Present,61.38,Grocery & Supermarket,Netherlands,In-store,1,1,1,48,1,52.11
+TXN-00016979,фрод с chip+PIN+present,Card-Present,22.36,Grocery & Supermarket,Netherlands,In-store,1,1,1,506,1,14.58
+TXN-00021742,фрод с chip+PIN+present,Card-Present,8.05,Restaurant & Dining,South Korea,In-store,1,1,1,214,0,6.03
+TXN-00022937,фрод с chip+PIN+present,Card-Present,247.19,Home Improvement,Italy,In-store,1,1,1,149,0,204.58
+TXN-00023010,фрод с chip+PIN+present,Account-Takeover,47.41,Hotel & Lodging,Romania,In-store,1,1,1,912,2,31.73
+TXN-00024605,фрод с chip+PIN+present,Synthetic-Identity,6.54,Electronics & Technology,Russia,In-store,1,1,1,56,1,6.16
+TXN-00026386,фрод с chip+PIN+present,Card-Present,61.86,Auto & Transportation,France,In-store,1,1,1,867,0,38.27
+TXN-00026577,фрод с chip+PIN+present,Synthetic-Identity,134.22,Clothing & Apparel,USA,In-store,1,1,1,39,0,100.11
+TXN-00026947,фрод с chip+PIN+present,Account-Takeover,180.29,Hotel & Lodging,Romania,In-store,1,1,1,347,1,166.12
+TXN-00031875,фрод с chip+PIN+present,Account-Takeover,17.04,Gas Station,Germany,In-store,1,1,1,1135,0,13.12
+TXN-00032261,фрод с chip+PIN+present,Account-Takeover,78.04,Gas Station,Nigeria,In-store,1,1,1,539,0,53.71
+TXN-00041060,фрод с chip+PIN+present,Account-Takeover,42.65,Restaurant & Dining,Netherlands,In-store,1,1,1,101,0,31.25
+TXN-00045370,фрод с chip+PIN+present,Account-Takeover,347.69,Electronics & Technology,Canada,In-store,1,1,1,75,3,261.2
+TXN-00047941,фрод с chip+PIN+present,Card-Present,27.72,Gas Station,Romania,In-store,1,1,1,63,3,16.77
+TXN-00055291,фрод с chip+PIN+present,Card-Present,29.79,Restaurant & Dining,South Africa,In-store,1,1,1,301,4,26.67
+TXN-00055646,фрод с chip+PIN+present,Card-Present,62.82,Grocery & Supermarket,Australia,In-store,1,1,1,902,0,42.55
+TXN-00055687,фрод с chip+PIN+present,Card-Present,100.35,Healthcare & Pharmacy,Canada,In-store,1,1,1,943,1,81.2
+TXN-00057326,фрод с chip+PIN+present,Card-Present,19.75,Restaurant & Dining,Canada,In-store,1,1,1,206,4,18.04
+TXN-00058178,фрод с chip+PIN+present,Card-Present,161.63,Home Improvement,China,In-store,1,1,1,224,0,156.74
+TXN-00059831,фрод с chip+PIN+present,Card-Present,123.32,Clothing & Apparel,Australia,In-store,1,1,1,883,0,81.96
+TXN-00062182,фрод с chip+PIN+present,Account-Takeover,162.91,Hotel & Lodging,France,In-store,1,1,1,2421,1,116.91
+TXN-00064624,фрод с chip+PIN+present,Account-Takeover,70.43,Healthcare & Pharmacy,Spain,In-store,1,1,1,1771,4,57.35
+TXN-00065390,фрод с chip+PIN+present,Card-Present,67.57,Restaurant & Dining,Russia,In-store,1,1,1,155,0,54.53
+TXN-00065463,фрод с chip+PIN+present,Card-Present,14.77,Gas Station,South Korea,In-store,1,1,1,178,0,14.34
+TXN-00066631,фрод с chip+PIN+present,Synthetic-Identity,18.87,Gas Station,South Africa,In-store,1,1,1,3,0,16.11
+TXN-00068887,фрод с chip+PIN+present,Synthetic-Identity,26.75,Gas Station,South Africa,In-store,1,1,1,22,3,19.2
+TXN-00069386,фрод с chip+PIN+present,Card-Present,73.36,Grocery & Supermarket,UK,In-store,1,1,1,1241,0,57.19
+TXN-00069875,фрод с chip+PIN+present,Account-Takeover,179.56,Hotel & Lodging,Romania,In-store,1,1,1,814,0,118.56
+TXN-00070967,фрод с chip+PIN+present,Synthetic-Identity,256.41,Auto & Transportation,Mexico,In-store,1,1,1,67,0,197.78
+TXN-00072761,фрод с chip+PIN+present,Account-Takeover,129.22,Healthcare & Pharmacy,Germany,In-store,1,1,1,442,1,90.78
+TXN-00073200,фрод с chip+PIN+present,Synthetic-Identity,180.48,Healthcare & Pharmacy,USA,In-store,1,1,1,36,1,128.79
+TXN-00074957,фрод с chip+PIN+present,Account-Takeover,21.22,Restaurant & Dining,Russia,In-store,1,1,1,531,0,18.8
+TXN-00075158,фрод с chip+PIN+present,Card-Present,165.95,Electronics & Technology,France,In-store,1,1,1,2658,3,118.48
+TXN-00080318,фрод с chip+PIN+present,Synthetic-Identity,49.0,Home Improvement,Australia,In-store,1,1,1,45,6,42.12
+TXN-00084445,фрод с chip+PIN+present,Synthetic-Identity,211.72,Hotel & Lodging,Romania,In-store,1,1,1,78,0,155.69
+TXN-00084751,фрод с chip+PIN+present,Account-Takeover,274.14,Online Retail,China,In-store,1,1,1,86,6,259.32
+TXN-00084871,фрод с chip+PIN+present,Card-Present,123.15,Gas Station,China,In-store,1,1,1,544,0,106.18
+TXN-00085794,фрод с chip+PIN+present,Card-Present,278.65,Hotel & Lodging,UK,In-store,1,1,1,2948,1,189.12
+TXN-00085854,фрод с chip+PIN+present,Card-Present,56.38,Healthcare & Pharmacy,Canada,In-store,1,1,1,403,0,36.53
+TXN-00091637,фрод с chip+PIN+present,Card-Present,106.49,Electronics & Technology,UK,In-store,1,1,1,189,0,79.91
+TXN-00093513,фрод с chip+PIN+present,Account-Takeover,36.11,Restaurant & Dining,USA,In-store,1,1,1,943,6,33.03
+TXN-00095092,фрод с chip+PIN+present,Account-Takeover,85.99,Entertainment & Streaming,UK,In-store,1,1,1,438,5,54.03
+TXN-00096189,фрод с chip+PIN+present,Card-Present,14.51,Grocery & Supermarket,USA,In-store,1,1,1,1560,3,9.27
