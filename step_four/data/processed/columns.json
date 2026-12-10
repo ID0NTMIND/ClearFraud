@@ -1,0 +1,91 @@
+{
+  "ids": [
+    "transaction_id",
+    "customer_id",
+    "card_id",
+    "merchant_id"
+  ],
+  "targets": [
+    "is_fraud",
+    "fraud_type",
+    "fraud_amount_lost"
+  ],
+  "leakage": {
+    "fraud_type": "полностью определяется is_fraud (Legitimate=0); утечка",
+    "fraud_amount_lost": ">0 ровно у фрода и = 0.6-1.0 * amount; утечка"
+  },
+  "redundant": {
+    "international_transaction": "== (merchant_country != 'USA'), 100% совпадение",
+    "high_risk_country": "== merchant_country in {China,Nigeria,Russia,Romania}",
+    "card_present": "== (transaction_channel == 'In-store'), 100% совпадение",
+    "transaction_day_of_week": "не совпадает с datetime у 100% строк",
+    "is_weekend": "следствие битого transaction_day_of_week"
+  },
+  "derived": [
+    "dow_true",
+    "is_weekend_true",
+    "hour_sin",
+    "hour_cos",
+    "amount_log",
+    "amount_last_1h_log",
+    "amount_last_24h_log",
+    "days_since_tx_log",
+    "browser_missing",
+    "browser_filled",
+    "gap_hours_true",
+    "is_first_customer_tx"
+  ],
+  "service": [
+    "dt",
+    "split",
+    "fold"
+  ],
+  "numerical": [
+    "transaction_amount",
+    "transaction_hour",
+    "card_present",
+    "customer_age",
+    "account_age_days",
+    "credit_limit",
+    "credit_score",
+    "num_cards_held",
+    "transactions_last_1h",
+    "transactions_last_24h",
+    "transactions_last_7d",
+    "amount_last_1h",
+    "amount_last_24h",
+    "days_since_last_transaction",
+    "distance_from_home_km",
+    "distance_from_last_tx_km",
+    "international_transaction",
+    "high_risk_country",
+    "amount_vs_avg_ratio",
+    "used_chip",
+    "used_pin",
+    "is_weekend",
+    "avg_transaction_amount_30d",
+    "std_transaction_amount_30d",
+    "num_declined_last_30d",
+    "num_chargebacks_ever"
+  ],
+  "categorical": [
+    "transaction_id",
+    "customer_id",
+    "card_id",
+    "merchant_id",
+    "transaction_datetime",
+    "merchant_category",
+    "merchant_country",
+    "transaction_day_of_week",
+    "customer_gender",
+    "customer_state",
+    "transaction_channel",
+    "device_type",
+    "browser",
+    "email_domain",
+    "fraud_type",
+    "dt",
+    "browser_filled",
+    "split"
+  ]
+}
